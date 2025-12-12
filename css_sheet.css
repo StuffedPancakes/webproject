@@ -1,0 +1,155 @@
+/*css file*/
+
+/* PAGE BACKGROUND — 3-color gradient */
+body {
+    background: linear-gradient(to bottom, #a8e063, #56ab2f, #f5f7a1);
+    font-family: Geneva, Arial, Helvetica, sans-serif;
+    margin: 0px auto;
+    border: solid;
+    border-color: orange;
+}
+
+/* BIG ROUNDED CORNERS & SOFT BORDERS */
+header, footer, nav, section, article {
+    border-radius: 40px;
+    border: 3px solid #ffffffaa;
+    box-shadow: 0 0 10px #ffffff55;
+    margin: 20px;
+}
+
+/* HEADER GRADIENT */
+header {
+    background: linear-gradient(to right, #6dd5fa, #2980b9, #6dd5fa);
+    display:block;
+    text-align:center;
+    padding: 25px;
+    color: white;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0px;
+    text-shadow: 3px 3px 5px #003366;
+}
+
+header h2 {
+    font-size: 24px;
+    margin: 0px;
+    text-shadow: 2px 2px 4px #004488;
+}
+
+/* FOOTER GRADIENT */
+footer {
+    clear: both;
+    display: block;
+    background: linear-gradient(to right, #b6fbff, #83a4d4, #b6fbff);
+    color: white;
+    text-align:center;
+    padding: 20px;
+}
+
+footer h2 {
+    font-size: 20px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+/* HEADINGS */
+h2 {
+    font-size: 24px;
+    text-align:center;
+    color: #F47D31;
+    text-shadow: 2px 2px 4px #888888;
+}
+
+h3 {
+    font-size: 18px;
+    text-align:center;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px black;
+}
+
+/* NAVIGATION – move to the RIGHT like example */
+nav {
+    display:block;
+    width:30%;
+    float:right;
+    padding: 20px;
+    background: linear-gradient(to bottom, #d4fc79, #96e6a1, #d4fc79);
+}
+
+/* NAV LINKS */
+nav a {
+    color: #0044cc;
+}
+
+nav a:link, nav a:visited {
+    display: block;
+    border-bottom: 2px solid #ffffffaa;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px;
+}
+
+nav a:hover {
+    text-decoration: none;
+    color: white;
+    background-color: #1e90ff;
+    border-radius: 10px;
+}
+
+/* MAIN SECTION */
+section {
+    display:block;
+    width:60%;
+    float:left;
+}
+
+section h1 {
+    padding: 5px;
+    font-size: 24px;
+    margin: 0px;
+    text-align:center;
+    color: #ff0000;
+}
+
+/* ARTICLE GRADIENT */
+article {
+    background: linear-gradient(to right, #f8ffae, #f6d365, #fda085);
+    display:block;
+    margin: 10px;
+    padding: 20px;
+}
+
+article header {
+    padding: 5px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+article h1 {
+    font-size: 20px;
+    color: white;
+}
+
+/* VIDEO RESIZES */
+video {
+    width: 90%;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #00000055;
+}
+
+/* RESPONSIVE DESIGN (required) */
+@media (max-width: 568px) {
+  nav {
+    float: none;
+    width: 100%;
+    min-height: 0em;
+  }
+
+  section {
+    float: none;
+    width: 100%;
+  }
+}
